@@ -45,7 +45,7 @@ semester: Angebotene Semester.
 
 Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
 
-0:  {          
+`0:  {          
 "id": "1565520"          
 "label": "RESTful Web Services"        
 "docent": "Prof. Dr. Andrej Bachmann"       
@@ -58,11 +58,11 @@ Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
 "day": "Montag"          
 "room": "FG028/029"          
 "splusname": "Restful§abach_2%48144 $ 2"         
-}        
+}`        
 
 **### \<Server\>/client.php?f=MySchedule&id[]=1332256**
 
-{        
+`{        
             "id": "1565520",       
             "label": "RESTful Web Services",        
             "docent": "Prof. Dr. Andrej Bachmann",       
@@ -75,7 +75,7 @@ Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
             "day": "Montag",          
             "room": "FG028\/029",           
             "splusname": "Restful§abach_2%48144 $ 2"          
-        }         
+        }`         
 
 Hier muss die ID der Vorlesungsstunde angegeben werden, jede Vorlesung in der Woche hat eine eigene ID
 
@@ -111,7 +111,7 @@ Liefert Änderungen für bestimmten Studiengang in bestimmten Semester
 
 **### \<Server\>/client.php?f=MSchedule&stg=md&sem=4&tt=SS**
 
-{    
+`{    
             "label": "RESTful Web Services",      
             "docent": "Prof. Dr. Andrej Bachmann",       
             "type": "Vorlesung",      
@@ -123,7 +123,7 @@ Liefert Änderungen für bestimmten Studiengang in bestimmten Semester
             "day": "Montag",              
             "room": "FG028\/029",             
             "changes": null             
-        }
+        }`
 
 Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
 
