@@ -35,10 +35,10 @@ Beispiel:
             ]
 }
 
-course: Studiengangkürzel
-year: Aktuelles Jahr
-labels: Studiengang auf deutsch und englisch
-semester: Angebotene Semester
+course: Studiengangkürzel. 
+year: Aktuelles Jahr. 
+labels: Studiengang auf deutsch und englisch. 
+semester: Angebotene Semester. 
 
 
 
