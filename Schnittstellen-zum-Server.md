@@ -13,8 +13,8 @@ Eine Liste der Kommandos wird in der Datei https://github.com/HochschuleHofStund
 beschrieben
 
 ## Beispiele (angelehnt an die Doku)
-### \<Server\>/client.php?f=Courses&tt=SS
-Liefert ...
+**### \<Server\>/client.php?f=Courses&tt=SS**
+
 
 SS in URL steht für Sommer Semester, WS ist auch möglich
 
@@ -42,7 +42,7 @@ semester: Angebotene Semester.
 
 
 
-### \<Server\>/client.php?f=Schedule&stg=Inf&sem=6&tt=SS
+**### \<Server\>/client.php?f=Schedule&stg=Inf&sem=6&tt=SS**
 
 0:  {
 "id": "1565520"
@@ -59,11 +59,19 @@ semester: Angebotene Semester.
 "splusname": "Restful§abach_2%48144 $ 2"
 }
 
-### \<Server\>/client.php?f=MySchedule&id[]=1332256
-Liefert ...
+**### \<Server\>/client.php?f=MySchedule&id[]=1332256**
 
-### \<Server\>/client.php?f=Changes&stg=Inf&sem=6&tt=SS
-Liefert ...
 
-### \<Server\>/client.php?f=MSchedule&stg=md&sem=4&tt=SS
-Liefert ...
+**### \<Server\>/client.php?f=Changes&stg=Inf&sem=6&tt=SS**
+
+
+Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
+
+Liefert Änderungen für bestimmten Studiengang in bestimmten Semester
+
+**### \<Server\>/client.php?f=MSchedule&stg=md&sem=4&tt=SS**
+
+
+Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
+
+Liefert Stundenplan für bestimmten Studiengang in bestimmten Semester
