@@ -8,8 +8,6 @@ Kennung: soapuser
 
 Password:F%98z&12
 
-___
-
 # Kommandos
 Eine Liste der Kommandos wird in der Datei https://github.com/HochschuleHofStundenplanapp/Schnittstelle/blob/master/php/docs.php
 beschrieben
@@ -22,7 +20,7 @@ SS in URL steht für Sommer Semester, WS ist auch möglich
 
 Beispiel:
 
-`{   "course": "MC",
+```{   "course": "MC",
 "year": "2016",          
             "labels": {             
                 "de": "Mobile Computing",          
@@ -34,7 +32,7 @@ Beispiel:
                 "4",         
                 "6"           
             ]          
-}`       
+}```       
 
 course: Studiengangkürzel.      
 year: Aktuelles Jahr.       
