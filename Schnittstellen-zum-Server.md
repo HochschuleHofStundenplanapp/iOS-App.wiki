@@ -8,6 +8,8 @@ Kennung: soapuser
 
 Password:F%98z&12
 
+___
+
 # Kommandos
 Eine Liste der Kommandos wird in der Datei https://github.com/HochschuleHofStundenplanapp/Schnittstelle/blob/master/php/docs.php
 beschrieben
