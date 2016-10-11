@@ -46,20 +46,20 @@ semester: Angebotene Semester.
 
 Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
 
-0:  {
-"id": "1565520"
-"label": "RESTful Web Services"
-"docent": "Prof. Dr. Andrej Bachmann"
-"type": "Vorlesung"
-"group": ""
-"starttime": "09:45"
-"endtime": "11:15"
-"startdate": "07.03.2016"
-"enddate": "23.01.2017"
-"day": "Montag"
-"room": "FG028/029"
-"splusname": "Restful§abach_2%48144 $ 2"
-}
+0:  {          
+"id": "1565520"          
+"label": "RESTful Web Services"        
+"docent": "Prof. Dr. Andrej Bachmann"       
+"type": "Vorlesung"         
+"group": ""            
+"starttime": "09:45"           
+"endtime": "11:15"             
+"startdate": "07.03.2016"          
+"enddate": "23.01.2017"         
+"day": "Montag"          
+"room": "FG028/029"          
+"splusname": "Restful§abach_2%48144 $ 2"         
+}        
 
 **### \<Server\>/client.php?f=MySchedule&id[]=1332256**
 
