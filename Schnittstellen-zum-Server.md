@@ -44,6 +44,8 @@ semester: Angebotene Semester.
 
 **### \<Server\>/client.php?f=Schedule&stg=Inf&sem=6&tt=SS**
 
+Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
+
 0:  {
 "id": "1565520"
 "label": "RESTful Web Services"
@@ -61,6 +63,7 @@ semester: Angebotene Semester.
 
 **### \<Server\>/client.php?f=MySchedule&id[]=1332256**
 
+Hier muss eine ID angegeben werden, liefert zz nichts zurück
 
 **### \<Server\>/client.php?f=Changes&stg=Inf&sem=6&tt=SS**
 
