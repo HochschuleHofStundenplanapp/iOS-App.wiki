@@ -1,1 +1,3 @@
-Hier werden die Beschreibungen der einzelnen Code-Snippets abgelegt
+Code-Snippets:
+
+1. URLConnection als Demo für ein HTTP-Request mit Kennung und Password
