@@ -20,7 +20,7 @@ SS in URL steht für Sommer Semester, WS ist auch möglich
 
 Beispiel:
 
-{       
+`{       
      "course": "MC",            
      "year": "2016",           
             "labels": {           
@@ -33,7 +33,7 @@ Beispiel:
                 "4",         
                 "6"           
             ]          
-}       
+}`       
 
 course: Studiengangkürzel.      
 year: Aktuelles Jahr.       
