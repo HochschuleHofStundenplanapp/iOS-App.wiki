@@ -14,6 +14,7 @@ beschrieben
 ### <Server>/client.php?f=Courses&tt=SS
 Liefert ...
 
+<Server>
 ### <Server>/client.php?f=Schedule&stg=Inf&sem=6&tt=SS
 Liefert ...
 
