@@ -21,24 +21,24 @@ SS in URL steht für Sommer Semester, WS ist auch möglich
 Beispiel:
 
 {
-            "course": "MC",
-            "year": "2016",
-            "labels": {
-                "de": "Mobile Computing",
-                "en": "Mobile Computing"
-            },
-            "semester": [
-                "1",
-                "2",
-                "4",
-                "6"
-            ]
-}
+            "course": "MC",            
+            "year": "2016",           
+            "labels": {           
+                "de": "Mobile Computing",          
+                "en": "Mobile Computing"           
+            },           
+            "semester": [           
+                "1",        
+                "2",                 
+                "4",         
+                "6"           
+            ]          
+}       
 
-course: Studiengangkürzel. 
-year: Aktuelles Jahr. 
-labels: Studiengang auf deutsch und englisch. 
-semester: Angebotene Semester. 
+course: Studiengangkürzel.      
+year: Aktuelles Jahr.       
+labels: Studiengang auf deutsch und englisch.        
+semester: Angebotene Semester.        
 
 
 
