@@ -47,37 +47,41 @@ semester: Angebotene Semester.
 
 Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
 
-`0:  {          
-"id": "1565520"          
-"label": "RESTful Web Services"        
-"docent": "Prof. Dr. Andrej Bachmann"       
-"type": "Vorlesung"         
-"group": ""            
-"starttime": "09:45"           
-"endtime": "11:15"             
-"startdate": "07.03.2016"          
-"enddate": "23.01.2017"         
-"day": "Montag"          
-"room": "FG028/029"          
-"splusname": "Restful§abach_2%48144 $ 2"         
-}`        
+```
+0: {          
+     "id": "1565520"          
+     "label": "RESTful Web Services"        
+     "docent": "Prof. Dr. Andrej Bachmann"       
+     "type": "Vorlesung"         
+     "group": ""            
+     "starttime": "09:45"           
+     "endtime": "11:15"             
+     "startdate": "07.03.2016"          
+     "enddate": "23.01.2017"         
+     "day": "Montag"          
+     "room": "FG028/029"          
+     "splusname": "Restful§abach_2%48144 $ 2"         
+}
+```        
 
 **### \<Server\>/client.php?f=MySchedule&id[]=1332256**
 
-`{        
-            "id": "1565520",       
-            "label": "RESTful Web Services",        
-            "docent": "Prof. Dr. Andrej Bachmann",       
-            "type": "Vorlesung",        
-            "group": "",         
-            "starttime": "09:45",        
-            "endtime": "11:15",         
-            "startdate": "07.03.2016",         
-            "enddate": "23.01.2017",        
-            "day": "Montag",          
-            "room": "FG028\/029",           
-            "splusname": "Restful§abach_2%48144 $ 2"          
-        }`         
+```
+{        
+       "id": "1565520",       
+       "label": "RESTful Web Services",        
+       "docent": "Prof. Dr. Andrej Bachmann",       
+       "type": "Vorlesung",        
+       "group": "",         
+       "starttime": "09:45",        
+       "endtime": "11:15",         
+       "startdate": "07.03.2016",         
+       "enddate": "23.01.2017",        
+       "day": "Montag",          
+       "room": "FG028\/029",           
+       "splusname": "Restful§abach_2%48144 $ 2"          
+}
+```         
 
 Hier muss die ID der Vorlesungsstunde angegeben werden, jede Vorlesung in der Woche hat eine eigene ID
 
@@ -85,27 +89,29 @@ Hier muss die ID der Vorlesungsstunde angegeben werden, jede Vorlesung in der Wo
 
 **### \<Server\>/client.php?f=Changes&stg=Inf&sem=6&tt=SS**
 
-`{          
-            "id": "729255",        
-            "label": "Fortgeschrittene Themen der Swift3 Programmierung",         
-            "docent": "Prof. Dr. Peter Stöhr",        
-            "comment": "",        
-            "reason": "Dienstlich",          
-            "group": "",
-            "splusname": "Swift3§pstöhr_2%48039 $ 2 Vertretung01",           
-            "original": {        
-                "day": "Dienstag",         
-                "time": "08:00",          
-                "date": "04.10.2016",         
-                "room": "FB004B"     
-            },       
-            "alternative": {
-                "day": "Mittwoch",
-                "time": "09:45",
-                "date": "12.10.2016",
-                "room": "FD242"
-            }
-        }`
+```
+{          
+       "id": "729255",        
+       "label": "Fortgeschrittene Themen der Swift3 Programmierung",         
+       "docent": "Prof. Dr. Peter Stöhr",        
+       "comment": "",        
+       "reason": "Dienstlich",          
+       "group": "",
+       "splusname": "Swift3§pstöhr_2%48039 $ 2 Vertretung01",           
+       "original": {        
+           "day": "Dienstag",         
+           "time": "08:00",          
+           "date": "04.10.2016",         
+           "room": "FB004B"     
+        },       
+        "alternative": {
+            "day": "Mittwoch",
+            "time": "09:45",
+            "date": "12.10.2016",
+            "room": "FD242"
+         }
+}
+```
 
 Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
 
