@@ -1,6 +1,6 @@
 Achtung! Diese Infos sind nur ein Zwischenstand der sich **jederzeit** ändern kann!
 Die genaue Dokumentation der Schnittstelle muss noch erstellt werden!
-
+`Server`
 # Server und Password
 Server: https://www.hof-university.de/soap/
 Kennung: soapuser
@@ -14,7 +14,6 @@ beschrieben
 ### <Server>/client.php?f=Courses&tt=SS
 Liefert ...
 
-<Server>
 ### <Server>/client.php?f=Schedule&stg=Inf&sem=6&tt=SS
 Liefert ...
 
