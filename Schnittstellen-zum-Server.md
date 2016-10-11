@@ -119,19 +119,21 @@ Liefert Änderungen für bestimmten Studiengang in bestimmten Semester
 
 **### \<Server\>/client.php?f=MSchedule&stg=md&sem=4&tt=SS**
 
-`{    
-            "label": "RESTful Web Services",      
-            "docent": "Prof. Dr. Andrej Bachmann",       
-            "type": "Vorlesung",      
-            "group": "",        
-            "starttime": "09:45",          
-            "endtime": "11:15",      
-            "startdate": "07.03.2016",         
-            "enddate": "23.01.2017",         
-            "day": "Montag",              
-            "room": "FG028\/029",             
-            "changes": null             
-        }`
+```
+{    
+       "label": "RESTful Web Services",      
+       "docent": "Prof. Dr. Andrej Bachmann",       
+       "type": "Vorlesung",      
+       "group": "",        
+       "starttime": "09:45",          
+       "endtime": "11:15",      
+       "startdate": "07.03.2016",         
+       "enddate": "23.01.2017",         
+       "day": "Montag",              
+       "room": "FG028\/029",             
+       "changes": null             
+}
+```
 
 Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
 
