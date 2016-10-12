@@ -39,7 +39,8 @@ Beispiel:
 course: Studiengangkürzel.      
 year: Aktuelles Jahr.       
 labels: Studiengang auf deutsch und englisch.        
-semester: Angebotene Semester. Achtung! Es sind nicht nur die "normalen Werte" 1,2,3,4,... möglich sondern auch andere. Diese Werte _müssen_ korrekte bei den anderen Aufrufen verwendet werden.   
+semester: Angebotene Semester.   
+Achtung! Es sind nicht nur die "normalen Werte" 1,2,3,4,... möglich sondern auch andere Zeichenketten. Diese Werte _müssen_ korrekt bei den anderen Aufrufen verwendet werden.   
 
 
 
