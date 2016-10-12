@@ -43,7 +43,7 @@ semester: Angebotene Semester.
 
 
 
-**### \<Server\>/client.php?f=Schedule&stg=Inf&sem=6&tt=SS**
+### \<Server\>/client.php?f=Schedule&stg=Inf&sem=6&tt=SS**
 
 Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
 
@@ -64,7 +64,7 @@ Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
 }
 ```        
 
-**### \<Server\>/client.php?f=MySchedule&id[]=1332256**
+### \<Server\>/client.php?f=MySchedule&id[]=1332256**
 
 ```
 {        
@@ -87,7 +87,7 @@ Hier muss die ID der Vorlesungsstunde angegeben werden, jede Vorlesung in der Wo
 
 
 
-**### \<Server\>/client.php?f=Changes&stg=Inf&sem=6&tt=SS**
+### \<Server\>/client.php?f=Changes&stg=Inf&sem=6&tt=SS**
 
 ```
 {          
@@ -117,7 +117,7 @@ Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
 
 Liefert Änderungen für bestimmten Studiengang in bestimmten Semester
 
-**### \<Server\>/client.php?f=MSchedule&stg=md&sem=4&tt=SS**
+### \<Server\>/client.php?f=MSchedule&stg=md&sem=4&tt=SS**
 
 ```
 {    
