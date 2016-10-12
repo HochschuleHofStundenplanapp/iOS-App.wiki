@@ -142,4 +142,4 @@ Liefert Stundenplan für bestimmten Studiengang in bestimmten Semester
 
 ## Bekannte Probleme
 
-1. Start- beziehungsweise Endzeitpunkt sind falsch!
+1. Start- beziehungsweise Endzeitpunkt sind teilweise falsch!
