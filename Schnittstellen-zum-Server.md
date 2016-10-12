@@ -13,7 +13,7 @@ Eine Liste der Kommandos wird in der Datei https://github.com/HochschuleHofStund
 beschrieben
 
 ## Beispiele (angelehnt an die Doku)
-**### \<Server\>/client.php?f=Courses&tt=SS**
+### \<Server\>/client.php?f=Courses&tt=SS**
 
 
 SS in URL steht für Sommer Semester, WS ist auch möglich
