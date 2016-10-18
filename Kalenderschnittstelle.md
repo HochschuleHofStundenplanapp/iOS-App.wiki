@@ -1,3 +1,31 @@
+# Kalenderschnittstelle
+
+## Methoden
+
+### create(Event)
+
+Erstellt einen neuen Eintrag im iOS Kalender.
+Verwendet die Daten aus dem übergebenen Event Objekt.
+Gibt die ID des neu angelegtem Kalendereintrags zurück wenn das Erstellen erfolgreich war.
+
+### update(id, Event)
+
+Aktualisiert einen Eintrag im iOS Kalender anhand der ID.
+Verwendet dafür die Daten aus dem übergebenen Event Objekten.
+Gibt die ID des aktualisiertem Kalendereintrags zurück wenn die Aktualisierung erfolgreich war.
+
+### delete(id)
+
+Löscht einen Eintrag aus dem iOS Kalender anhand der ID.
+Gibt zurück ob das löschen erfolgreich war.
+
+### setAlarm(id, alarm[EKAlarm])
+
+Setzt die Benachrichtigungen eines Eintrags im iOS Kalender neu.
+Verwendet das alarm Array.
+
+---
+
 import UIKit
 import EventKit
 
@@ -6,14 +34,14 @@ class Schnittstelle_Kalender: NSObject {
     //var calendar : EKCalendar
     
     //Erzeugt Event und schreibt es in Kalender
-    func create(title: String, startDate: Date, endDate: Date, location: String, description: String) -> String{
+    func create(event: Event) -> String{
         
         //liefert EventId zurück
         return ""
     }
     
     //Aktualisiert Werte des übergebenem Events
-    func update(eventId: String, title: String, startDate: Date, endDate: Date, location: String, description: String) -> String{
+    func update(eventId: String, event: Event) -> String{
         
         //liefert EventId zurück
         return ""
