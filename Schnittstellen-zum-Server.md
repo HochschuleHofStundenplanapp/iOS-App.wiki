@@ -66,10 +66,15 @@ Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
 ```        
 
 Fünf verschiedene Arten von "type": "Vorlesung", "Vorlesung Fixzeit", "Übungen", "Blockveranstaltung" und "Praktikumsblock".    
-Bei Blockveranstaltungen und Praktikumsblöcken ist das startdate und enddate gleich.   
-startdate und enddate ist im Wintersemester falsch und enddate ist im Sommersemester falsch.   
+Bei Blockveranstaltungen und Praktikumsblöcken ist das startdate und enddate gleich. 
+  
+**Achtung**, die Werte für startdate und enddate können unter Umständen falsch sein! Im Wintersemester liegt das startdate immer im vorhergehenden Semester. Beim Sommersemester ist das enddate falsch, es liegt ausserhalb des Semesters.
 
+Für die Dauer der Semester gilt:
+* Das Wintersemester beginnt am 1. Oktober und endet am 25. Januar.
+* Das Sommersemester beginnt am 15. März und endet am 10. Juli.
 
+Liegt das Anfangsdatum an einem Freitag, Samstag oder Sonntag, beginnt das Semester erst am darauffolgenden Montag. Liegt das Enddatum an einem Samstag, Sonntag oder Montag, endet das Semester am vorherigen Freitag.
 
 ### \<Server\>/client.php?f=MySchedule&id[]=1332256
 
