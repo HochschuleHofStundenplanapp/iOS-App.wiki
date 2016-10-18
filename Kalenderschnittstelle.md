@@ -16,11 +16,16 @@ Gibt die ID des aktualisiertem Kalendereintrags zurück wenn die Aktualisierung 
 
 Löscht einen Eintrag aus dem iOS Kalender anhand der ID.
 Gibt zurück ob das löschen erfolgreich war.
+Löscht den Eintrag nur falls keine Beschreibung angelegt wurde, was auf eine Bearbeitung des Nutzers deutet.
 
 ## setAlarm(eventId, alarm[EKAlarm])
 
 Setzt die Benachrichtigungen eines Eintrags im iOS Kalender neu.
 Verwendet das alarm Array.
+
+## Kalendersynchronisation
+
+Der Stundenplan soll nur manuell in den Kalender synchronisiert werden, über einen Button in der Titelleiste. Damit falls man für jemand anderen den Stundenplan nachschaut nicht der Stundenplan im Kalender geändert wird.
 
 ---
 # Code
