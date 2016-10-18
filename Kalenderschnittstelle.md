@@ -1,25 +1,23 @@
-# Kalenderschnittstelle
+# Methoden
 
-## Methoden
-
-### create(Event)
+## create(Event)
 
 Erstellt einen neuen Eintrag im iOS Kalender.
 Verwendet die Daten aus dem übergebenen Event Objekt.
 Gibt die ID des neu angelegtem Kalendereintrags zurück wenn das Erstellen erfolgreich war.
 
-### update(id, Event)
+## update(id, Event)
 
 Aktualisiert einen Eintrag im iOS Kalender anhand der ID.
 Verwendet dafür die Daten aus dem übergebenen Event Objekten.
 Gibt die ID des aktualisiertem Kalendereintrags zurück wenn die Aktualisierung erfolgreich war.
 
-### delete(id)
+## delete(id)
 
 Löscht einen Eintrag aus dem iOS Kalender anhand der ID.
 Gibt zurück ob das löschen erfolgreich war.
 
-### setAlarm(id, alarm[EKAlarm])
+## setAlarm(id, alarm[EKAlarm])
 
 Setzt die Benachrichtigungen eines Eintrags im iOS Kalender neu.
 Verwendet das alarm Array.
