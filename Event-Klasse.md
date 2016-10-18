@@ -19,6 +19,4 @@ Die Event Klasse ist für ein Event (Termin) gedacht.
             self.description = description
             self.eventID = eventID
         }
-        getter
-        setter
     }
