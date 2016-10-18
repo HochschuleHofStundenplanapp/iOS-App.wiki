@@ -1,5 +1,7 @@
 Die Event Klasse ist für ein Event (Termin) gedacht.
 
+---
+# Code
     class Event {
         eventID?: String
         title: String
