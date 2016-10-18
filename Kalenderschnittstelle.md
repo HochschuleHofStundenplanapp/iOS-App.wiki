@@ -1,3 +1,7 @@
+# Kalendersynchronisation
+
+Der Stundenplan soll nur manuell in den Kalender synchronisiert werden, über einen Button in der Titelleiste. Damit falls man für jemand anderen den Stundenplan nachschaut nicht der Stundenplan im Kalender geändert wird.
+
 # Methoden
 
 ## create(Event)
@@ -22,10 +26,6 @@ Löscht den Eintrag nur falls keine Beschreibung angelegt wurde, was auf eine Be
 
 Setzt die Benachrichtigungen eines Eintrags im iOS Kalender neu.
 Verwendet das alarm Array.
-
-## Kalendersynchronisation
-
-Der Stundenplan soll nur manuell in den Kalender synchronisiert werden, über einen Button in der Titelleiste. Damit falls man für jemand anderen den Stundenplan nachschaut nicht der Stundenplan im Kalender geändert wird.
 
 ---
 # Code
