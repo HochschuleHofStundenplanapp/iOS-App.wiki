@@ -6,54 +6,55 @@ Erstellt einen neuen Eintrag im iOS Kalender.
 Verwendet die Daten aus dem übergebenen Event Objekt.
 Gibt die ID des neu angelegtem Kalendereintrags zurück wenn das Erstellen erfolgreich war.
 
-## update(id, Event)
+## update(eventId, Event)
 
 Aktualisiert einen Eintrag im iOS Kalender anhand der ID.
 Verwendet dafür die Daten aus dem übergebenen Event Objekten.
 Gibt die ID des aktualisiertem Kalendereintrags zurück wenn die Aktualisierung erfolgreich war.
 
-## delete(id)
+## delete(eventId)
 
 Löscht einen Eintrag aus dem iOS Kalender anhand der ID.
 Gibt zurück ob das löschen erfolgreich war.
 
-## setAlarm(id, alarm[EKAlarm])
+## setAlarm(eventId, alarm[EKAlarm])
 
 Setzt die Benachrichtigungen eines Eintrags im iOS Kalender neu.
 Verwendet das alarm Array.
 
 ---
+# Code
 
-import UIKit
-import EventKit
+    import UIKit
+    import EventKit
 
-class Schnittstelle_Kalender: NSObject {
+    class Schnittstelle_Kalender: NSObject {
     
-    //var calendar : EKCalendar
+        //var calendar : EKCalendar
     
-    //Erzeugt Event und schreibt es in Kalender
-    func create(event: Event) -> String{
+        //Erzeugt Event und schreibt es in Kalender
+        func create(event: Event) -> String{
         
-        //liefert EventId zurück
-        return ""
-    }
+            //liefert EventId zurück
+            return ""
+        }
     
-    //Aktualisiert Werte des übergebenem Events
-    func update(eventId: String, event: Event) -> String{
+        //Aktualisiert Werte des übergebenem Events
+        func update(eventId: String, event: Event) -> String{
         
-        //liefert EventId zurück
-        return ""
-    }
+            //liefert EventId zurück
+            return ""
+        }
 
-    //Entfernt übergebenes Event
-    func delete(eventId: String)-> Bool{
+        //Entfernt übergebenes Event
+        func delete(eventId: String)-> Bool{
         
-        //Erfolgreich? Ja? Nein?
-        return false
-    }
+            //Erfolgreich? Ja? Nein?
+            return false
+        }
     
-    //Fügt vorhandenem Eintrag Alarm hinzu
-    func setAlarm(eventId: String, alarm: [EKAlarm]){
+        //Fügt vorhandenem Eintrag Alarm hinzu
+        func setAlarm(eventId: String, alarm: [EKAlarm]){
         
+        }
     }
-}
