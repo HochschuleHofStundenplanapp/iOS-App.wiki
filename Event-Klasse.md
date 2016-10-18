@@ -10,7 +10,15 @@ Die Event Klasse ist für ein Event (Termin) gedacht.
         location: String
         description: String
 
-        Konstruktor
+        //Konstruktor
+        public Event (title: String, startDate: Date, endDate: Date, location: String, description: String, eventID?: String) {
+		self.title = title
+		self.startDate = startDate
+		self.endDate = endDate
+		self.location = location
+		self.description = description
+		self.eventID = eventID
+	}
         getter
         setter
     }
