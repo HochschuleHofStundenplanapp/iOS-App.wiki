@@ -20,6 +20,8 @@ func loadChanges(?) {
 
 Zurückgelieferte Models:
 
+//Wichtig! Bei allen Uhrzeiten wird ein zusätzliches Dummy-Datum (1.1.2000) hinzugefügt. Bei allen Daten wird eine Dummy-Uhrzeit (23:00:00) hinzugefügt.
+
 Course {
    contraction : String
    nameDe: String
@@ -37,10 +39,10 @@ Lecture {
   docent: String
   type: String
   group: String
-  starttime: NSDate
-  endTime: NSDate
-  startdate: NSDate
-  enddate: NSDate
+  starttime: Date
+  endTime: Date
+  startdate: Date
+  enddate: Date
   day: String
   room: String
 }
@@ -55,12 +57,12 @@ ChangedLecture {
   docent: String  
   comment: String
   oldDay: String
-  oldTime: NSDate
-  oldDate: NSDate
+  oldTime: Date
+  oldDate: Date
   oldRoom:  String
   newDay: String
-  newTime: NSDate
-  newDate: NSDate
+  newTime: Date
+  newDate: Date
   newRoom:  String
 }
 
