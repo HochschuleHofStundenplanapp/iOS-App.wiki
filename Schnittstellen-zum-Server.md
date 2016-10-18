@@ -67,7 +67,7 @@ Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
 
 Fünf verschiedene Arten von "type": "Vorlesung", "Vorlesung Fixzeit", "Übungen", "Blockveranstaltung" und "Praktikumsblock".    
 Bei Blockveranstaltungen und Praktikumsblöcken ist das startdate und enddate gleich.   
-startdate ist im Wintersemester falsch und enddate ist im Sommersemester falsch.   
+startdate und enddate ist im Wintersemester falsch und enddate ist im Sommersemester falsch.   
 
 
 
