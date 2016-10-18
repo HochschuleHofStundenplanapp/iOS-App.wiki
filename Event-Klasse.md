@@ -1,3 +1,7 @@
+# Event Klasse
+
+Die Event Klasse ist für ein Event (Termin) gedacht.
+
     class Event {
         eventID?: String
         title: String
