@@ -3,10 +3,10 @@ Die genaue Dokumentation der Schnittstelle muss noch erstellt werden!
 
 # Server und Password
 Server: https://www.hof-university.de/soap/
+Testserver: http://sh-web02.hof-university.de/soap/client.php
 
-Kennung: soapuser
-
-Password:F%98z&12
+Kennung: test
+Password:test
 
 # Kommandos
 Eine Liste der Kommandos wird in der Datei https://github.com/HochschuleHofStundenplanapp/Schnittstelle/blob/master/php/docs.php
