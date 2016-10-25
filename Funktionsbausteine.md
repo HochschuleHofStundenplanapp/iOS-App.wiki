@@ -5,6 +5,6 @@ Zuständig für das einfügen in den iOS Kalender
 # Stundenplanverwaltung    
 Auswahl von bestimmten Vorlesungen aus der Abfrage. Verwaltet den angepassten Stundenplan. 
 # Stundenplanänderungen    
-Fragt Stundenplanänderungen vom Server ab und bearbeitet diese. Trägt Daten im Hintergrund ab.
+Fragt Stundenplanänderungen vom Server ab und bearbeitet diese. Fragt Daten im Hintergrund ab.
 # Persistent   
 Persistente Speicherung des Stundenplans, der Einstellungen.
