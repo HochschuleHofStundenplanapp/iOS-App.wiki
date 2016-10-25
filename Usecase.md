@@ -6,6 +6,7 @@
 ## Start der App 
 ### Im Semester
 * Laden der Stundenplanänderungen
+* Laden des Stundenplans aus dem Cache
 * Anzeigen des Stundenplans 
     
 ### Kurz vor Semesterbeginn     
@@ -14,4 +15,3 @@
 
 ## Resume 
 * Laden der Stundenplanänderungen nach einer bestimmten Zeit
-
