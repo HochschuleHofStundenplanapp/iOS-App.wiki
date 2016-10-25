@@ -1,9 +1,14 @@
 
 
 # First Start
+
+Studiengänge Liste holen
+
 --> Einrichtungs Screen
 
 --> Stundenplan Screen
+
+Stunenplan/Änderungen aktualisieren
 
 # Erneuter Start
 * wenn neues Semester (Winter/Sommer) --> Einrichtungs Screen
@@ -13,7 +18,6 @@
 # Resume
 
 * zu letztem Screen gehen (Default)
-* Änderungen aktualisieren falls die App nicht in der letzten XX Minuten geöffnet wurde
 
 # Allgemein
 
@@ -50,5 +54,7 @@ falls Daten vorhanden, diese laden ansonten leer
 # Zukünftige Features
 
 * Änderungen in der Nähe der Hochschule öffter aktualisieren
+
+* Bei Resume Änderungen aktualisieren falls die App nicht in der letzten XX Minuten geöffnet wurde
 
 * Sommer/Winter Vorauswahl treffen
