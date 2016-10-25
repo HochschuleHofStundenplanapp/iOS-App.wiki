@@ -1,6 +1,8 @@
 ## 1. Erster Start der App  
-Anzeigen der Einstellungen. (das Datum des ersten Starten wird in den Userdefaults gespeichert, Semesterbeginn und Semesterende wird gespeichert)
+Laden der Studiengänge für WS und SS. Das Datum des ersten Starten wird in den Userdefaults gespeichert (Speicherung ob App das erste mal gestartet wurde). Anzeigen der Einstellungen.  
 ## 2. Start der App im Semester   
-Anzeigen des Stundenplans  (Vergleich des aktuellen Datums mit Semesterbeginn und Semesterende)
-## 3. Start der App eine Woche vor Semesterbeginn
-Anzeigen der Einstellungen (Vergleich des aktuellen Datums mit Semesterende)
+Anzeigen des Stundenplans. Laden der Stundenplanänderungen (Manuell oder Automatisch).
+## 3. Start der App kurz vor Semesterbeginn (Zeitpunkt wird später definiert)
+Laden der Studiengänge für WS und SS. Anzeigen der Einstellungen. 
+
+## 4. Stundenplan speichern
