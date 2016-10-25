@@ -6,5 +6,9 @@ Zuständig für das einfügen in den iOS Kalender
 Auswahl von bestimmten Vorlesungen aus der Abfrage. Verwaltet den angepassten Stundenplan. 
 ## Stundenplanänderungen    
 Fragt Stundenplanänderungen vom Server ab und bearbeitet diese. Fragt Daten im Hintergrund ab.
-## Persistent   
+## Persistenz   
 Persistente Speicherung des Stundenplans, der Einstellungen.
+## Einstellungen  
+Einstellen des Studiengangs, des Semesters und der Vorlesungen.
+## Zeit   
+Erkennt des erstmalige Starten der App (Weiterleitung auf Einstellungen). Erkennt ob das aktuelle Semester noch läuft (Wenn das Semester zu Ende ist, löschen der Daten, Weiterleitung auf Einstellungen,). 
