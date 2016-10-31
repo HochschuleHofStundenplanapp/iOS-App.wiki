@@ -2,10 +2,10 @@ Achtung! Diese Infos sind nur ein Zwischenstand der sich **jederzeit** ändern k
 Die genaue Dokumentation der Schnittstelle muss noch erstellt werden!
 
 # Server und Password
-Server: https://www.hof-university.de/soap/
+Server: https://www.hof-university.de/soap/  
 Testserver: http://sh-web02.hof-university.de/soap/client.php
 
-Kennung: test
+Kennung: test  
 Password:test
 
 # Kommandos
