@@ -114,10 +114,10 @@ Stundenplan wurde mit dem iOS Kalender synchronisiert
 Stundenplan und Stundenplanänderungen werden aktualisiert
 2. **Akteur**   
 Nutzer 
-3. **Voraussetzungen**
-Nutzer hat einen Stundenplan angelegt     
+3. **Voraussetzungen**    
+Nutzer hat einen Stundenplan angelegt       
 Tab "Stundenplan" oder "Änderungen" ist geöffnet
-4. **Ablauf des Anwendungsfalls**   
-Auf Button "Aktualisieren" klicken 
-5. **Nachbedingung** 
+4. **Ablauf des Anwendungsfalls**     
+Auf Button "Aktualisieren" klicken   
+5. **Nachbedingung**     
 Stundenplan und Stundenplanänderungen wurden aktualisiert
