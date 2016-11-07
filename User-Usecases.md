@@ -98,13 +98,18 @@ Zusatzinformationen werden angezeigt
 
 xxxxxxxxxxxxxxxxx
 
-## Stundenplan mit iOS Kalender synchronisieren 
-1. **Beschreibung**   
-skadjfklasjfklajsdf
-2. **Akteur**
-3. **Voraussetzungen**
-4. **Ablauf des Anwendungsfalls**
-5. **Nachbedingung** 
+## Stundenplan synchronisieren    
+1. **Beschreibung**    
+Erstellten Stundenplan wird mit dem iOS Kalender synchronisiert
+2. **Akteur**    
+Nutzer  
+3. **Voraussetzungen**   
+Nutzer hat einen Stundenplan angelegt     
+Tab "Stundenplan" oder "Änderungen" ist geöffnet    
+4. **Ablauf des Anwendungsfalls**       
+Auf Button "Synchronisieren" klicken
+5. **Nachbedingung**    
+Stundenplan wurde mit dem iOS Kalender synchronisiert
 
 ## Daten aktualisieren 
 1. **Beschreibung**   
