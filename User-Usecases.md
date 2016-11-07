@@ -96,8 +96,6 @@ Bei gewünschter Vorlesungen auf "i" klicken
 5. **Nachbedingung**    
 Zusatzinformationen werden angezeigt
 
-xxxxxxxxxxxxxxxxx
-
 ## Stundenplan synchronisieren    
 1. **Beschreibung**    
 Erstellten Stundenplan wird mit dem iOS Kalender synchronisiert
@@ -113,8 +111,13 @@ Stundenplan wurde mit dem iOS Kalender synchronisiert
 
 ## Daten aktualisieren 
 1. **Beschreibung**   
-skadjfklasjfklajsdf
-2. **Akteur**
+Stundenplan und Stundenplanänderungen werden aktualisiert
+2. **Akteur**   
+Nutzer 
 3. **Voraussetzungen**
-4. **Ablauf des Anwendungsfalls**
+Nutzer hat einen Stundenplan angelegt     
+Tab "Stundenplan" oder "Änderungen" ist geöffnet
+4. **Ablauf des Anwendungsfalls**   
+Auf Button "Aktualisieren" klicken 
 5. **Nachbedingung** 
+Stundenplan und Stundenplanänderungen wurden aktualisiert
