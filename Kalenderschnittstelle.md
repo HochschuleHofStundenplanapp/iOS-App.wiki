@@ -4,16 +4,16 @@ Der Stundenplan soll nur manuell in den Kalender synchronisiert werden, über ei
 
 # Methoden
 
-## create(Event)
+## create(EKEvent)
 
 Erstellt einen neuen Eintrag im iOS Kalender.
-Verwendet die Daten aus dem übergebenen Event Objekt.
+Verwendet die Daten aus dem übergebenen EKEvent Objekt.
 Gibt die ID des neu angelegtem Kalendereintrags zurück wenn das Erstellen erfolgreich war.
 
-## update(eventId, Event)
+## update(eventId, EKEvent)
 
 Aktualisiert einen Eintrag im iOS Kalender anhand der ID.
-Verwendet dafür die Daten aus dem übergebenen Event Objekten.
+Verwendet dafür die Daten aus dem übergebenen EKEvent Objekten.
 Gibt die ID des aktualisiertem Kalendereintrags zurück wenn die Aktualisierung erfolgreich war.
 
 ## delete(eventId)
@@ -21,11 +21,6 @@ Gibt die ID des aktualisiertem Kalendereintrags zurück wenn die Aktualisierung 
 Löscht einen Eintrag aus dem iOS Kalender anhand der ID.
 Gibt zurück ob das löschen erfolgreich war.
 Löscht den Eintrag nur falls keine Beschreibung angelegt wurde, was auf eine Bearbeitung des Nutzers deutet.
-
-## setAlarm(eventId, alarm[EKAlarm])
-
-Setzt die Benachrichtigungen eines Eintrags im iOS Kalender neu.
-Verwendet das alarm Array.
 
 ---
 # Code
