@@ -83,6 +83,8 @@ Mit Klick auf "Löschen" bestätigen
 5. **Nachbedingung**      
 Vorlesung wurde aus Stundenplan gelöscht   (Änderungen anpassen)
 
+## Stundenplan löschen
+
 ## Zusätzliche Informationen zur Vorlesung anzeigen   
 1. **Beschreibung**   
 Zusatzinformationen zur Vorlesung werden angezeigt
@@ -109,15 +111,28 @@ Auf Button "Synchronisieren" klicken
 5. **Nachbedingung**    
 Stundenplan wurde mit dem iOS Kalender synchronisiert
 
-## Daten aktualisieren 
+## Stundenplan aktualisieren 
 1. **Beschreibung**   
-Stundenplan und Stundenplanänderungen werden aktualisiert
+Stundenplan wird aktualisiert
 2. **Akteur**   
 Nutzer 
 3. **Voraussetzungen**    
 Nutzer hat einen Stundenplan angelegt       
-Tab "Stundenplan" oder "Änderungen" ist geöffnet
+Tab "Stundenplan" ist geöffnet
 4. **Ablauf des Anwendungsfalls**     
-Auf Button "Aktualisieren" klicken   
+In der Tabelle nach unten wischen  
 5. **Nachbedingung**     
-Stundenplan und Stundenplanänderungen wurden aktualisiert
+Stundenplan wurde aktualisiert
+
+## Stundenplanänderungen aktualisieren 
+1. **Beschreibung**   
+Stundenplanänderungen wird aktualisiert
+2. **Akteur**   
+Nutzer 
+3. **Voraussetzungen**    
+Nutzer hat einen Stundenplan angelegt       
+Tab "Stundenplan" ist geöffnet
+4. **Ablauf des Anwendungsfalls**     
+In der Tabelle nach unten wischen  
+5. **Nachbedingung**     
+Stundenplanänderungen wurden aktualisiert
