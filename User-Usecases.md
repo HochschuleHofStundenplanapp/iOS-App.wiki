@@ -1,4 +1,4 @@
-## Stundenplan anzeigen (1)
+## Stundenplan anzeigen 
 1. **Beschreibung**   
 Personalisierten Stundenplan anzeigen
 2. **Akteur**   
@@ -10,19 +10,6 @@ Tab "Stundenplan" anklicken
 5. **Nachbedingung**    
 Tab wird geöffnet    
 Stundenplan wird angezeigt   
-
-## Stundenplan anzeigen (2)
-1. **Beschreibung**   
-Personalisierten Stundenplan anzeigen
-2. **Akteur**   
-Nutzer
-3. **Voraussetzungen**   
-Nutzer hat keinen Stundenplan angelegt
-4. **Ablauf des Anwendungsfalls**    
-Tab "Stundenplan" anklicken    
-5. **Nachbedingung**    
-Tab wird geöffnet    
-Leerer Stundenplan wird angezeigt (Oder Einstellungen anzeigen)
 
 ## Stundenplanänderungen anzeigen
 1. **Beschreibung**   
@@ -51,7 +38,7 @@ Tab wird geöffnet
 
 ## Erstellen des Stundenplans
 1. **Beschreibung**    
-Vorlesungen zum Stundenplan hinzufügen
+Personalisierten Stundenplan erstellen 
 2. **Akteur**    
 Nutzer
 3. **Voraussetzungen**   
@@ -62,28 +49,9 @@ Auswahl Winter oder Sommersemester
 Auswahl der Studiengänge   
 Auswahl des Semester   
 Auswahl der Vorlesungen    
-Mit Button "Fertig" bestätigen
 5. **Nachbedingung**     
 Stundenplan wurde angelegt und gespeichert    
 Weiterleitung auf Tab "Stundenplan"
-
-
-## Vorlesung aus Stundenplan löschen   
-1. **Beschreibung**       
-Eine bestimmte Vorlesung aus dem Stundenplan löschen
-2. **Akteur**   
-Nutzer
-3. **Voraussetzungen**    
-Tab "Stundenplan" ist geöffnet   
-Nutzer hat einen Stundenplan angelegt
-4. **Ablauf des Anwendungsfalls**  
-Bei gewünschtes Vorlesung nach links wischen     
-Button "Löschen" erscheint    
-Mit Klick auf "Löschen" bestätigen
-5. **Nachbedingung**      
-Vorlesung wurde aus Stundenplan gelöscht   (Änderungen anpassen)
-
-## Stundenplan löschen
 
 ## Zusätzliche Informationen zur Vorlesung anzeigen   
 1. **Beschreibung**   
