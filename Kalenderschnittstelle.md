@@ -33,14 +33,14 @@ Löscht den Eintrag nur falls keine Beschreibung angelegt wurde, was auf eine Be
         //var calendar : EKCalendar
     
         //Erzeugt Event und schreibt es in Kalender
-        func create(event: Event) -> String{
+        func create(event: EKEvent) -> String{
         
             //liefert EventId zurück
             return ""
         }
     
         //Aktualisiert Werte des übergebenem Events
-        func update(eventId: String, event: Event) -> String{
+        func update(eventId: String, event: EKEvent) -> String{
         
             //liefert EventId zurück
             return ""
@@ -51,10 +51,5 @@ Löscht den Eintrag nur falls keine Beschreibung angelegt wurde, was auf eine Be
         
             //Erfolgreich? Ja? Nein?
             return false
-        }
-    
-        //Fügt vorhandenem Eintrag Alarm hinzu
-        func setAlarm(eventId: String, alarm: [EKAlarm]){
-        
         }
     }
