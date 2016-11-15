@@ -16,11 +16,11 @@ Aktualisiert einen Eintrag im iOS Kalender anhand der ID.
 Verwendet dafür die Daten aus dem übergebenen EKEvent Objekten.
 Gibt die ID des aktualisiertem Kalendereintrags zurück wenn die Aktualisierung erfolgreich war.
 
-## delete(eventId)
+## delete(p_eventId, p_withNotes)
 
 Löscht einen Eintrag aus dem iOS Kalender anhand der ID.
 Gibt zurück ob das löschen erfolgreich war.
-Löscht den Eintrag nur falls keine Beschreibung angelegt wurde, was auf eine Bearbeitung des Nutzers deutet.
+Löscht den Eintrag falls p_withNotes auf false gesetzt nur falls keine Beschreibung angelegt wurde, was auf eine Bearbeitung des Nutzers deutet, ansonsten auch mit Beschreibung.
 
 ---
 # Code
@@ -47,7 +47,7 @@ Löscht den Eintrag nur falls keine Beschreibung angelegt wurde, was auf eine Be
         }
 
         //Entfernt übergebenes Event
-        func delete(eventId: String)-> Bool{
+        func delete(eventId: String, withNotes: Bool?=false)-> Bool{
         
             //Erfolgreich? Ja? Nein?
             return false
