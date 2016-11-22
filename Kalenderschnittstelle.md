@@ -4,13 +4,13 @@ Der Stundenplan soll nur manuell in den Kalender synchronisiert werden, über ei
 
 # Methoden
 
-## create(EKEvent)
+## create(p_EKEvent)
 
 Erstellt einen neuen Eintrag im iOS Kalender.
 Verwendet die Daten aus dem übergebenen EKEvent Objekt.
 Gibt die ID des neu angelegtem Kalendereintrags zurück wenn das Erstellen erfolgreich war.
 
-## update(eventId, EKEvent)
+## update(p_eventId, p_EKEvent)
 
 Aktualisiert einen Eintrag im iOS Kalender anhand der ID.
 Verwendet dafür die Daten aus dem übergebenen EKEvent Objekten.
@@ -33,21 +33,21 @@ Löscht den Eintrag falls p_withNotes auf false gesetzt nur falls keine Beschrei
         //var calendar : EKCalendar
     
         //Erzeugt Event und schreibt es in Kalender
-        func create(event: EKEvent) -> String{
+        func create(p_event: EKEvent) -> String{
         
             //liefert EventId zurück
             return ""
         }
     
         //Aktualisiert Werte des übergebenem Events
-        func update(eventId: String, event: EKEvent) -> String{
+        func update(p_eventId: String, p_event: EKEvent) -> String{
         
             //liefert EventId zurück
             return ""
         }
 
         //Entfernt übergebenes Event
-        func delete(eventId: String, withNotes: Bool?=false)-> Bool{
+        func delete(p_eventId: String, p_withNotes: Bool?=false)-> Bool{
         
             //Erfolgreich? Ja? Nein?
             return false
