@@ -1,0 +1,1 @@
+Darstellung der Daten im Studenplan, wenn Studiengang **Betriebswirtschaft** und Semester **5** gewählt wird. 
