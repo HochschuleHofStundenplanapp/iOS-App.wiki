@@ -6,3 +6,4 @@
 * Anlegen der Klassen "Semester", "Semesters" 
 * Daten werden beim Herunterladen immer mit den vorhandenen verglichen. Die gespeicherten Selektionen werden auf die neuen Daten übertragen
 * Identifizierung einer Vorlesung anhand des Namen, Wochentag, Uhrzeit
+* Identifizierung eines Studiengangs anhand des Namen
