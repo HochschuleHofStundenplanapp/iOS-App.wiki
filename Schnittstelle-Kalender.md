@@ -4,6 +4,10 @@ Der Stundenplan soll nur manuell in den Kalender synchronisiert werden, über ei
 
 # Methoden
 
+## createCalendar()
+
+Erzeugt einen eigenen Kalander mit dem Standard Kalander Identifier. Löscht vorher jeden Kalender mit dem Identifier.
+
 ## create(p_EKEvent)
 
 Erstellt einen neuen Eintrag im iOS Kalender.
