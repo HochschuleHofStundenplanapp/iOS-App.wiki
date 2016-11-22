@@ -61,7 +61,8 @@ Im Link: stg="Studiengangkürzel" sem="Semester" tt="SS oder WS"
      "enddate": "23.01.2017"         
      "day": "Montag"          
      "room": "FG028/029"          
-     "splusname": "Restful§abach_2%48144 $ 2"         
+     "splusname": "Restful§abach_2%48144 $ 2" 
+     "comment": "(Inf5+MC5+MI5)"        
 }
 ```        
 
@@ -91,7 +92,8 @@ Liegt das Anfangsdatum an einem Freitag, Samstag oder Sonntag, beginnt das Semes
        "enddate": "23.01.2017",        
        "day": "Montag",          
        "room": "FG028\/029",           
-       "splusname": "Restful§abach_2%48144 $ 2"          
+       "splusname": "Restful§abach_2%48144 $ 2"
+       "comment": "(Inf5+MC5+MI5)"          
 }
 ```         
 
