@@ -4,9 +4,18 @@ Der Stundenplan soll nur manuell in den Kalender synchronisiert werden, über ei
 
 # Methoden
 
+## init()
+
+Prüft ob der Kalender für unsere App bereits existiert. Falls dieser noch nicht existiert, wird ein neuer Kalender erzeugt und der Identifier in ScheduleCalendarID abgelegt, ansonsten wird nur der Identifier in unsere Variable gespeichert.
+
 ## createCalendar()
 
-Erzeugt einen eigenen Kalander mit dem Standard Kalander Identifier. Löscht vorher jeden Kalender mit dem Identifier.
+Erzeugt einen eigenen Kalander mit dem Standard Kalender Identifier.
+
+## removeCalendar() -> Bool
+
+Löscht den Kalander mit dem angegebenem Kalender Identifier. 
+Bei erfolgreichem Löschen wird true, bei Fehlern false zurückgegeben.
 
 ## create(p_EKEvent)
 
