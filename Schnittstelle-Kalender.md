@@ -2,6 +2,10 @@
 
 Der Stundenplan soll nur manuell in den Kalender synchronisiert werden, über einen Button in der Titelleiste. Damit falls man für jemand anderen den Stundenplan nachschaut nicht der Stundenplan im Kalender geändert wird.
 
+# lecutresIds : dictionary (singleton)
+key: lecutre 
+Inhalt: id's
+
 # Methoden
 
 ## init()
@@ -29,8 +33,28 @@ Aktualisiert einen Eintrag im iOS Kalender anhand der ID.
 Verwendet dafür die Daten aus dem übergebenen EKEvent Objekten.
 Gibt die ID des aktualisiertem Kalendereintrags zurück wenn die Aktualisierung erfolgreich war.
 
+## deleteAllEvents(p_eventIds)
+Löscht alle Events im Kalendar
+
 ## removeEvent(p_eventId, p_withNotes)
 
 Löscht einen Eintrag aus dem iOS Kalender anhand der ID.
 Gibt zurück ob das löschen erfolgreich war.
 Löscht den Eintrag falls p_withNotes auf false gesetzt nur falls keine Beschreibung angelegt wurde, was auf eine Bearbeitung des Nutzers deutet, ansonsten auch mit Beschreibung.
+
+# convertScheduleInEvents (schedule: Schedule)
+Wandelt den Stundenplan in Kalender Events um.
+In Dictonary schreiben
+
+
+Von Controller:
+kompletten Stundenplan speichern
+Pro Stundenplaneintrag IDs für zugehörige Cal Events speichern
+
+# schedule
+Schedule
+
+# updateICalCalendar(oldCalendar, newCalendar)
+
+# writeEventsInCalendar()
+Schreibt Events in Kalender
