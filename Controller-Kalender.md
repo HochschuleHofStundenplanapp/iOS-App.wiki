@@ -32,4 +32,3 @@ In Dictonary schreiben
 # writeEventsInCalendar()
 Schreibt Events in Kalender
 
-
