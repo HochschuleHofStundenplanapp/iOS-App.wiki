@@ -2,7 +2,7 @@
 
 Der Stundenplan soll nur manuell in den Kalender synchronisiert werden, über einen Button in der Titelleiste. Damit falls man für jemand anderen den Stundenplan nachschaut nicht der Stundenplan im Kalender geändert wird.
 
-# lecutresIds : dictionary (singleton)
+## lecutresIds : dictionary (singleton)
 key: lecutre 
 Inhalt: id's
 
@@ -42,7 +42,7 @@ Löscht einen Eintrag aus dem iOS Kalender anhand der ID.
 Gibt zurück ob das löschen erfolgreich war.
 Löscht den Eintrag falls p_withNotes auf false gesetzt nur falls keine Beschreibung angelegt wurde, was auf eine Bearbeitung des Nutzers deutet, ansonsten auch mit Beschreibung.
 
-# convertScheduleInEvents (schedule: Schedule)
+## convertScheduleInEvents (schedule: Schedule)
 Wandelt den Stundenplan in Kalender Events um.
 In Dictonary schreiben
 
