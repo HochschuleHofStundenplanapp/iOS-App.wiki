@@ -12,49 +12,42 @@ Inhalt: id's
 
 Prüft ob der Kalender für unsere App bereits existiert. Falls dieser noch nicht existiert, wird ein neuer Kalender erzeugt und der Identifier in ScheduleCalendarID abgelegt, ansonsten wird nur der Identifier in unsere Variable gespeichert.
 
-## createCalendar()
+## private createCalendar()
 
 Erzeugt einen eigenen Kalander mit dem Standard Kalender Identifier.
 
-## removeCalendar() -> Bool
+## public removeCalendar() -> Bool
 
 Löscht den Kalander mit dem angegebenem Kalender Identifier. 
 Bei erfolgreichem Löschen wird true, bei Fehlern false zurückgegeben.
 
-## createEvent(p_EKEvent)
+## private createEvent(p_EKEvent)
 
 Erstellt einen neuen Eintrag im iOS Kalender.
 Verwendet die Daten aus dem übergebenen EKEvent Objekt.
 Gibt die ID des neu angelegtem Kalendereintrags zurück wenn das Erstellen erfolgreich war.
 
-## updateEvent(p_eventId, p_EKEvent)
+## update updateEvent(p_eventId, p_EKEvent)
 
 Aktualisiert einen Eintrag im iOS Kalender anhand der ID.
 Verwendet dafür die Daten aus dem übergebenen EKEvent Objekten.
 Gibt die ID des aktualisiertem Kalendereintrags zurück wenn die Aktualisierung erfolgreich war.
 
-## deleteAllEvents(p_eventIds)
-Löscht alle Events im Kalendar
-
-## removeEvent(p_eventId, p_withNotes)
-
+## private removeEvent(p_eventId, p_withNotes)
 Löscht einen Eintrag aus dem iOS Kalender anhand der ID.
 Gibt zurück ob das löschen erfolgreich war.
 Löscht den Eintrag falls p_withNotes auf false gesetzt nur falls keine Beschreibung angelegt wurde, was auf eine Bearbeitung des Nutzers deutet, ansonsten auch mit Beschreibung.
 
-## convertScheduleInEvents (schedule: Schedule)
+## public removeAllEvents(p_eventIds)
+Löscht alle Events im Kalendar
+
+## public convertScheduleInEvents (schedule: Schedule)
 Wandelt den Stundenplan in Kalender Events um.
 In Dictonary schreiben
 
 
 # Von Controller:
-kompletten Stundenplan speichern
-Pro Stundenplaneintrag IDs für zugehörige Cal Events speichern
+## public updateICal(oldCalendar, newCalendar)
 
-## schedule
-Schedule
-
-## updateICalCalendar(oldCalendar, newCalendar)
-
-## writeEventsInCalendar()
+## public writeEventsInCalendar()
 Schreibt Events in Kalender
