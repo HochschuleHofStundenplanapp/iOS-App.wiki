@@ -4,23 +4,12 @@ Pro Stundenplaneintrag IDs für zugehörige Cal Events speichern
 # schedule
 Schedule
 
-# Events
-[EKEvent]
-(- eventId
-- title
-- starttime
-- endtime
-- location
-- notes
-- date
-.. alles von EKEvent)
-
-Dictonary
-key lecutre mit Inhalt id's
-singleton
+# lecutresIds : dictionary (singleton)
+key: lecutre 
+Inhalt: id's
 
 # deleteAllEvents()
-
+Löscht alle Events im Kalendar
 
 # updateICalCalendar(oldCalendar, newCalendar)
 
