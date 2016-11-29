@@ -47,14 +47,14 @@ Wandelt den Stundenplan in Kalender Events um.
 In Dictonary schreiben
 
 
-Von Controller:
+# Von Controller:
 kompletten Stundenplan speichern
 Pro Stundenplaneintrag IDs für zugehörige Cal Events speichern
 
-# schedule
+## schedule
 Schedule
 
-# updateICalCalendar(oldCalendar, newCalendar)
+## updateICalCalendar(oldCalendar, newCalendar)
 
-# writeEventsInCalendar()
+## writeEventsInCalendar()
 Schreibt Events in Kalender
