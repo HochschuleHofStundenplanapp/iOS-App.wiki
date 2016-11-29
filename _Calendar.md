@@ -1,1 +1,0 @@
-[Controller](https://github.com/HochschuleHofStundenplanapp/iOS-App/wiki/Controller-Kalender)
