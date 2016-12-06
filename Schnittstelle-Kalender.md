@@ -3,9 +3,9 @@
 Der Stundenplan soll nur manuell in den Kalender synchronisiert werden, über einen Button in der Titelleiste. Damit falls man für jemand anderen den Stundenplan nachschaut nicht der Stundenplan im Kalender geändert wird.
 
 # Variablen
-## lecutreIds : dictionary (singleton)
-key: lecutre
-Inhalt: id's
+## lecutreIds : dictionary (singleton)       
+key: lecutre ID                        
+Inhalt: EKEvents ID's
 
 # Methoden
 
@@ -48,6 +48,10 @@ Löscht alle Events im Kalendar
 
 ## public convertLecureToEKEvents (lecure: Lecure)
 Wandelt die Vorlesung in ein EKEvents um.
+
+## private searchCalendar(title, startdate, starttime)
+Sucht nach einem EKEvent und liefert EKEvent ID zurück
+Vielleicht direkt Predicate
 
 
 
