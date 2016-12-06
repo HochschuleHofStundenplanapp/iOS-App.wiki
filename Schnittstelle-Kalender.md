@@ -39,3 +39,7 @@ Löscht den Eintrag falls p_withNotes auf false gesetzt nur falls keine Beschrei
 
 ## public convertLecureToEKEvents (lecure: Lecure)
 Wandelt die Vorlesung in ein EKEvents um.
+
+# Notizen
+An 2-wöchige Vorlesungen denken
+Blockvorlesungen
