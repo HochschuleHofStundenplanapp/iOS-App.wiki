@@ -16,14 +16,14 @@ Prüft ob der Kalender für unsere App bereits existiert. Falls dieser noch nich
 Löscht den Kalander mit dem angegebenem Kalender Identifier. 
 Bei erfolgreichem Löschen wird true, bei Fehlern false zurückgegeben.
 
-## public createAllEvents ([p_EKEvent])
+## public createAllEvents (lecutres : [Lecutre])
 Erstellt mehrer Events
 Speichert ID's in lecutreIds.
 Erstellt einen neuen Eintrag im iOS Kalender.
 Verwendet die Daten aus dem übergebenen EKEvent Objekt.
 Gibt die ID des neu angelegtem Kalendereintrags zurück wenn das Erstellen erfolgreich war.
 
-## public updateAllEvents(p_EKEvents : [EKEvent])
+## public updateAllEvents(lectures: [Lecture])
 Aktualisiert mehrere Events
 Suchen die ID's aus lecutreIds für den Update Aufruf
 Aktualisiert einen Eintrag im iOS Kalender anhand der ID.
