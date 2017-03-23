@@ -1,1 +1,1 @@
-blalflkdn
+Komponentenbeschreibung
