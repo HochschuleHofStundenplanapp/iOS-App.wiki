@@ -1,5 +1,5 @@
-# Komponenten Diagramm
-![Komponenten Diagramm](https://github.com/HochschuleHofStundenplanapp/iOS-App/blob/Development/Bilder/Komponeten%20Diagramm%20ScharrerGlaser.jpg?raw=true)
+# Diagramm
+![Diagramm](https://github.com/HochschuleHofStundenplanapp/iOS-App/blob/Development/Bilder/Komponeten%20Diagramm%20ScharrerGlaser.jpg?raw=true)
 
 # Einstellungen
 Zum Bearbeiten der Einstellungen werden die gespeicherten Einstellungen (Semesterzeit(WS/SS), Studiengang, Semester, Vorlesungen) temporär verwendet.
