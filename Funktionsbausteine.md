@@ -1,6 +1,6 @@
 ## Netzwerk  
 Zuständig für die Abfrage vom Server. Fragt alle Studiengänge, den Stundenplan für ein bestimmten Studiengang und alle Stundenplanänderungen ab.  
-## Kalender            
+## Kalender             
 Zuständig für das einfügen in den iOS Kalender   
 ## Stundenplanverwaltung    
 Auswahl von bestimmten Vorlesungen aus der Abfrage. Verwaltet den angepassten Stundenplan. 
