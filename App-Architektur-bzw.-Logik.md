@@ -1,3 +1,6 @@
+# Architektur 
+
+# Logik 
 * Alle Einstellungen werden in der Singleton Klasse "Settings" verwaltet
 * Vorgenommene Einstellungen werden erst bei drücken des Bestätigung-Buttons übernommen
 * Es gibt zwei Instanzen von "Settings", eine Instanz für Einstellungen und eine Andere für die Stundenplan-Ansicht
