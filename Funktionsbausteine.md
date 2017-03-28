@@ -10,5 +10,3 @@ Fragt Stundenplanänderungen vom Server ab und bearbeitet diese. Fragt Daten im 
 Persistente Speicherung des Stundenplans, der Einstellungen.
 ## Einstellungen  
 Einstellen des Studiengangs, des Semesters und der Vorlesungen.
-## Zeit   
-Erkennt des erstmalige Starten der App (Weiterleitung auf Einstellungen). Erkennt ob das aktuelle Semester noch läuft (Wenn das Semester zu Ende ist, löschen der Daten, Weiterleitung auf Einstellungen,). Speichern des Semsterstart und Semesterende.
