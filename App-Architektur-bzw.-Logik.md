@@ -3,7 +3,7 @@
 
 ### Network
 * Holen aller Daten
-* Umwandeln uns speichern
+* Umwandeln und speichern
 * "Job Done" melden
 
 ### TO DO
