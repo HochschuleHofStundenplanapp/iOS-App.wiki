@@ -43,3 +43,8 @@ Wandelt die Vorlesung in ein EKEvents um.
 # Notizen
 An 2-wöchige Vorlesungen denken
 Blockvorlesungen
+
+Parameter für Interationen:
+Name: interation
+Werte: 0,7,14
+Werte stehen für den Abstand zwischen den Vorlesungen
