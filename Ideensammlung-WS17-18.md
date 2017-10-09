@@ -26,9 +26,13 @@ Wann ist die nächste Vorlesung?
 8. GPS Geo Location
 
 (Bastian Kusserow, Maxi Sonntag, Philipp Dümlein)
--> Montag!
+- Erweiterung reason-Feld
+- Kalenderschnittstelle (Auswahl Kalender)
+- personalisierter Kalender parallel
+- Wecker?
 
 (Christian Pöhlmann)
--> Montag!
+- wann fährt der nächste Bus nach der Vorlesung? (frei verfügbar?)
+- Vorschläge von Design umsetzen
 
 Projektleiter (intern: Johannes Franz, extern: Christian Pfeiffer)
