@@ -30,4 +30,4 @@ Neues Widgetdesign -> Bitte Screenshot an cpfeiffer@hof-university.de
 
 BUG (Marcel Team)
 =====
-Sommersemester/Wintersemester Auswahl Bug
+Sommersemester/Wintersemester Auswahl Bug (solved)
